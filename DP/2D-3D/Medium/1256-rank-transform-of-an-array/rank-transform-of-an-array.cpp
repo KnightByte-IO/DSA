@@ -5,7 +5,7 @@ public:
 
         set<int> st(arr.begin(), arr.end());
 
-        map<int,int>mp;
+        unordered_map<int,int>mp;
 
         int i=1;
         for(int s:st){
